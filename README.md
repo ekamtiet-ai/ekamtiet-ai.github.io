@@ -1,16 +1,22 @@
 # Ekam Walia – Portfolio
 
-Personal portfolio site. Plain HTML, CSS and JavaScript, no build step.
+This portfolio uses plain HTML, CSS and JavaScript. No build step is required.
 
-- `index.html` is the whole site (pages switch with the URL hash, for example `#projects`).
+- `index.html` contains the pages, styles and scripts. Sections use URL fragments such as `#projects`. With JavaScript disabled, the site displays all seven sections on one page.
+- `images/` contains project screenshots, the EW favicon and the social preview.
+- `fonts/` contains the Latin IBM Plex Sans and Serif web fonts from Google Fonts and the SIL Open Font License.
 - `files/` holds the résumé and report PDFs the download buttons point to.
 - `.nojekyll` tells GitHub Pages to serve the files exactly as they are.
 
+## Preview locally
+
+Run `python -m http.server 3000` from the repository root and open <http://localhost:3000/>. Use the Jump button or Ctrl/Cmd+K to navigate. The slash shortcut can be disabled in the dialog.
+
 ## Deploy with GitHub Pages
-1. Create a public repository named `ekamtiet-ai.github.io` on your GitHub account.
-2. Upload everything in this folder to the repository root (including `.nojekyll` and `files/`).
-3. Open Settings, then Pages, and set Source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at https://ekamtiet-ai.github.io
+
+Keep the asset folders beside `index.html`. In Settings → Pages, select **Deploy from a branch**, then `main` and `/ (root)`. After merging changes to `main`, check the Pages deployment and test the three downloads on <https://ekamtiet-ai.github.io/>. Review the PDFs for private information before replacing them.
+
+If the domain changes, update the canonical and Open Graph URLs in `index.html`.
 
 ## Custom domain
 1. In Settings, then Pages, type your domain under "Custom domain" and save. GitHub adds a `CNAME` file for you.
