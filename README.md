@@ -1,25 +1,22 @@
-# Ekam Walia – Portfolio
+# Ekam Walia
 
-This portfolio uses plain HTML, CSS and JavaScript. No build step is required.
+[ekamtiet-ai.github.io](https://ekamtiet-ai.github.io/)
 
-- `index.html` contains the pages, styles and scripts. Sections use URL fragments such as `#projects`. With JavaScript disabled, the site displays all seven sections on one page.
-- `images/` contains project screenshots, the EW favicon and the social preview.
-- `fonts/` contains the Latin IBM Plex Sans and Serif web fonts from Google Fonts and the SIL Open Font License.
-- `files/` holds the résumé and report PDFs the download buttons point to.
-- `.nojekyll` tells GitHub Pages to serve the files exactly as they are.
+I’m a Computer Engineering student at Thapar Institute of Engineering and Technology in Patiala. I built this site to keep my projects and college research in one place.
 
-## Preview locally
+The [projects page](https://ekamtiet-ai.github.io/#projects) includes the website I built for [ElectroFusion](https://www.electrofusiontiet.in/), our student research society. Students can browse past activities, meet the team and find out how to join.
 
-Run `python -m http.server 3000` from the repository root and open <http://localhost:3000/>. Use the Jump button or Ctrl/Cmd+K to navigate. The slash shortcut can be disabled in the dialog.
+## Research
 
-## Deploy with GitHub Pages
+- [The Paradox of Prosperity](files/Paradox_of_Prosperity_Report.pdf) compares happiness rankings across Indian states with economic data and responses from our survey of 48 people.
+- [Single Slit Diffraction Using Hair](files/Single_Slit_Diffraction_Using_Hair.pdf) documents our attempt to measure the thickness of a hair with a laser. We could see the diffraction pattern, but our ruler wasn’t precise enough to get a reliable measurement.
 
-Keep the asset folders beside `index.html`. In Settings → Pages, select **Deploy from a branch**, then `main` and `/ (root)`. After merging changes to `main`, check the Pages deployment and test the three downloads on <https://ekamtiet-ai.github.io/>. Review the PDFs for private information before replacing them.
+## Running the site locally
 
-If the domain changes, update the canonical and Open Graph URLs in `index.html`.
+The HTML, CSS and JavaScript are in [index.html](index.html). There’s no build step. Run this command from the repository root.
 
-## Custom domain
-1. In Settings, then Pages, type your domain under "Custom domain" and save. GitHub adds a `CNAME` file for you.
-2. At your domain registrar, add four A records for `@` pointing to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
-3. Add a CNAME record for `www` pointing to `ekamtiet-ai.github.io`.
-4. Wait for DNS to update (up to 24 hours), then tick "Enforce HTTPS" in Settings, then Pages.
+```sh
+python -m http.server 3000
+```
+
+Open [localhost:3000](http://localhost:3000/). Press `/` to jump between sections. With JavaScript off, you can scroll through the whole site on one page.
