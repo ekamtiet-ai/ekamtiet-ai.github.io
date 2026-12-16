@@ -1,19 +1,22 @@
-# Ekam Walia – Portfolio
+# Ekam Walia
 
-Personal portfolio site. Plain HTML, CSS and JavaScript, no build step.
+[ekamtiet-ai.github.io](https://ekamtiet-ai.github.io/)
 
-- `index.html` is the whole site (pages switch with the URL hash, for example `#projects`).
-- `files/` holds the résumé and report PDFs the download buttons point to.
-- `.nojekyll` tells GitHub Pages to serve the files exactly as they are.
+I’m a Computer Engineering student at Thapar Institute of Engineering and Technology in Patiala. I built this site to keep my projects and college research in one place.
 
-## Deploy with GitHub Pages
-1. Create a public repository named `ekamtiet-ai.github.io` on your GitHub account.
-2. Upload everything in this folder to the repository root (including `.nojekyll` and `files/`).
-3. Open Settings, then Pages, and set Source to "Deploy from a branch", branch `main`, folder `/ (root)`.
-4. After a minute the site is live at https://ekamtiet-ai.github.io
+The [projects page](https://ekamtiet-ai.github.io/#projects) includes the website I built for [ElectroFusion](https://www.electrofusiontiet.in/), our student research society. Students can browse past activities, meet the team and find out how to join.
 
-## Custom domain
-1. In Settings, then Pages, type your domain under "Custom domain" and save. GitHub adds a `CNAME` file for you.
-2. At your domain registrar, add four A records for `@` pointing to 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
-3. Add a CNAME record for `www` pointing to `ekamtiet-ai.github.io`.
-4. Wait for DNS to update (up to 24 hours), then tick "Enforce HTTPS" in Settings, then Pages.
+## Research
+
+- [The Paradox of Prosperity](files/Paradox_of_Prosperity_Report.pdf) compares happiness rankings across Indian states with economic data and responses from our survey of 48 people.
+- [Single Slit Diffraction Using Hair](files/Single_Slit_Diffraction_Using_Hair.pdf) documents our attempt to measure the thickness of a hair with a laser. We could see the diffraction pattern, but our ruler wasn’t precise enough to get a reliable measurement.
+
+## Running the site locally
+
+The HTML, CSS and JavaScript are in [index.html](index.html). There’s no build step. Run this command from the repository root.
+
+```sh
+python -m http.server 3000
+```
+
+Open [localhost:3000](http://localhost:3000/). Press `/` to jump between sections. With JavaScript off, you can scroll through the whole site on one page.
